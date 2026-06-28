@@ -1,5 +1,6 @@
 .env
-node_modules/
-dist/
 .claude/
-eval_dataset.json
+data/
+__pycache__/
+*.pyc
+.venv/
